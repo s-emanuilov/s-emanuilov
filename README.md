@@ -1,25 +1,15 @@
 ### Hi, I'm Simeon Emanuilov
 
-[![Website URL](https://img.shields.io/badge/website-unfoldai.com-yellow?logo=adguard&style=for-the-badge)](https://unfoldai.com/)
+[![Website URL](https://img.shields.io/badge/website-premiumsoft.io-yellow?logo=adguard&style=for-the-badge)](https://premiumsoft.io/)
 [![LinkedIn URL](https://img.shields.io/badge/LinkedIn-Connect-blue?logo=linkedin&style=for-the-badge)](https://www.linkedin.com/in/simeon-emanuilov/)
 [![Twitter URL](https://img.shields.io/badge/Twitter-Follow-blue?logo=twitter&style=for-the-badge)](https://twitter.com/s_emanuilov)
 [![Medium URL](https://img.shields.io/badge/Medium-Follow-black?logo=medium&style=for-the-badge)](https://medium.com/@simeon.emanuilov)
 
-## Software Engineer, PhD | Production ML/DL Systems
+Founder of [Premium Software](https://premiumsoft.io/), co-founder of [WorldMind](https://worldmind.co/). 15 years in software, the last decade in ML. 
 
-I build reliable, scalable AI systems for production environments. My work focuses on ML system architecture, LLM deployment, RAG systems, and the practical engineering challenges of shipping AI at scale.
+I build tools that make documents usable by AI: [Monkt](https://monkt.com/) turns documents and web pages into clean Markdown/JSON for LLMs and agents, and [Tomefile](https://tomefile.com/) is local RAG in a single file, for when the data shouldn't leave your machine. Open source: [LitePali](https://litepali.com/), lightweight ColPali document retrieval. 
 
-**What I'm working on:**
-- Building AI products at [UnfoldAI](https://unfoldai.com)
-- Developing ML systems for clients using Python, FastAPI, and Django
-- Contributing to open-source projects and sharing practical ML implementations
-- Writing about production ML architecture and real-world AI engineering
-
-**Technologies I work with:**
-Python • FastAPI • Django • Docker • Kubernetes • PostgreSQL • LLMs • RAG Systems • ML/DL Deployment
-
-**Connect:**
-Best way to reach me is through [LinkedIn](https://www.linkedin.com/in/simeon-emanuilov/) or check out my writing at [UnfoldAI](https://unfoldai.com/).
+I also run [UnfoldAI](https://unfoldai.com/), my AI lab and writing. PhD, Sofia University. Writing *Local AI in Production*.
 
 <hr/>
 
